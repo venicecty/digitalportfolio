@@ -1,0 +1,15 @@
+.banner {
+  padding: 30px 0;
+  background: var(--accent);
+  margin-top: 20px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+.banner p {
+  color: white;
+  max-width: 700px;
+  padding: 0 10px;
+  margin: 0 auto;
+  text-align: center;
+}

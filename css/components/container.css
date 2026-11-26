@@ -1,0 +1,44 @@
+.nav,
+.banner,
+main,
+.footer {
+  width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 1030px) {
+  .nav,
+  .banner,
+  main,
+  .footer {
+    width: 850px;
+  }
+}
+
+@media (max-width: 880px) {
+  .nav,
+  .banner,
+  main,
+  .footer {
+    width: 700px;
+  }
+}
+
+@media (max-width: 730px) {
+  .nav,
+  .banner,
+  main,
+  .footer {
+    width: 550px;
+  }
+}
+
+@media (max-width: 580px) {
+  .nav,
+  .banner,
+  main,
+  .footer {
+    width: 400px;
+  }
+}

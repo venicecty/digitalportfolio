@@ -1,0 +1,26 @@
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.contact-links a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--accent);
+}
+
+.contact-links i {
+  font-size: 32px;
+}
+
+.contact-links small {
+  font-weight: 400;
+  color: var(--text);
+}
+
+.contact-links a:hover {
+  color: var(--accent-dark);
+}

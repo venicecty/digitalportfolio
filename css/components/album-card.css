@@ -1,0 +1,42 @@
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.album-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1/1;
+  background-color: var(--accent-light);
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+  overflow: hidden;
+  position: relative;
+}
+
+.album-card span {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+}
+
+.album-card:hover {
+  opacity: 0.9;
+}
+
+.album-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(230, 232, 235, 0.3);
+}
+
+.album-card span {
+  position: relative;
+}

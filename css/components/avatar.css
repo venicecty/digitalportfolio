@@ -1,0 +1,10 @@
+.avatar {
+  display: block;
+  margin: 0 auto 20px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  opacity: 0.8;
+}

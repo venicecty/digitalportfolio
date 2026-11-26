@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&display=swap');
+
+@import url('components/container.css');
+@import url('components/avatar.css');
+@import url('components/nav.css');
+@import url('components/banner.css');
+@import url('components/card.css');
+@import url('components/album-card.css');
+@import url('components/typeform.css');
+@import url('components/footer.css');
+@import url('components/contact.css');
+
+:root {
+  --bg: #e6e8eb;
+  --text: #444b55;
+  --dark: #2b3038;
+  --accent: #66788a;
+  --accent-light: #b4bcc6;
+  --accent-dark: #4d5c6b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Abhaya Libre", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px 0;
+  text-align: center;
+}
+
+section {
+  margin-top: 40px;
+}
+
+h1, h2, h3 {
+  font-family: "Alegreya Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 0;
+}
+
+h1 { color: var(--dark); }
+h2, h3 { color: var(--text); }
+
+a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+a:hover {
+  color: var(--accent-light);
+}
